@@ -12,3 +12,6 @@ Welcome to the analisis_semana_4 wiki!
 
 <img width="580" alt="image" src="https://github.com/user-attachments/assets/6f2aed82-b3c1-4dac-ac13-c7c6b84db6d9" />
 
+<img width="506" alt="image" src="https://github.com/user-attachments/assets/b23c8457-db3c-44ac-94ae-02bec1405572" />
+
+
